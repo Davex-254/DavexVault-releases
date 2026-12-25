@@ -24,3 +24,4 @@ Get the latest APK from [Releases](https://github.com/Davex-254/DavexVault-relea
 
 - Sign in required for new downloads
 - Downloaded files work offline
+
