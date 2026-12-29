@@ -4,11 +4,11 @@ Movies, series, anime, Live TV, novels and music in one app.
 
 ## Download
 
-Get the latest APK from [Releases](https://github.com/Davex-254/DavexVault-releases/releases/latest).
+Download the latest APK: https://freemovieboxhd.com/api/download-apk?source=release_readme
 
 ## Install
 
-- Download the APK from the latest release
+- Download the APK from the link above
 - Allow install from browser/files if Android asks
 - Updating: install over the old app, your data stays
 
