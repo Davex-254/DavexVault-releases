@@ -1,7 +1,7 @@
 {
-  "versionName": "2.9.3",
-  "versionCode": 392,
+  "versionName": "2.9.4",
+  "versionCode": 393,
   "forceUpdate": false,
-  "changelog": "Movies, series, anime, Live TV, novels and music in one app\nFaster search, home feeds and stream loading\nDownloads save directly to Download folder\nMusic Library, TikTok Saver and offline playback improved\nPicture-in-picture, subtitles, quality and source choices\nProfile, downloads and navigation fixes",
-  "downloadUrl": "https://github.com/Davex-254/DavexVault-releases/releases/download/v2.9.3/DavexVault-v2.9.3.apk"
+  "changelog": "Homepage titles open complete again: audio, description and episodes fixed (stale homepage cache dropped)\nUpdate download fixed: no more Download failed, real progress percent and MB\nUpdate prompt and notification can now be dismissed with Later or X\nRelease notes now show what was actually fixed in each version",
+  "downloadUrl": "https://github.com/Davex-254/DavexVault-releases/releases/download/v2.9.4/DavexVault-v2.9.4.apk"
 }
